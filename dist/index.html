@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="theme-color" content="#140c24" />
+    <title>Happy 18th Birthday, My Love 🌻🌹🌷</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-DA7hu2sa.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CTd8j5e3.css">
+  </head>
+  <body>
+    <!-- Fullscreen Interactive 3D WebGL Canvas -->
+    <canvas id="bg-canvas" aria-label="Interactive 3D flower garden scene"></canvas>
+
+    <!-- Subtle Ambient Vignette & Golden-Hour Glow Overlay -->
+    <div id="sky-tint" class="sky-tint" aria-hidden="true"></div>
+
+    <!-- Floating Ambient Music Toggle (Web Audio API Chimes) -->
+    <button
+      id="music-toggle"
+      class="music-btn"
+      type="button"
+      aria-label="Toggle romantic background melody"
+      aria-pressed="false"
+    >
+      <span class="music-bars" aria-hidden="true">
+        <i></i><i></i><i></i><i></i>
+      </span>
+      <span class="music-label">Play Melody ✨</span>
+    </button>
+
+    <!-- Interactive Hint Pill -->
+    <div id="tap-hint" class="tap-hint" aria-hidden="true">
+      ✨ Tip: Tap any 3D flower to make it bloom
+    </div>
+
+    <!-- =========================================================
+         SECTION 1: MIDNIGHT COUNTDOWN / LOCK SCREEN
+         ========================================================= -->
+    <section id="lock-screen" class="lock-screen" aria-label="Birthday countdown lock screen">
+      <div class="lock-card glass-panel">
+        <p class="eyebrow">November 29, 2026 • 12:00 AM</p>
+        <h1 class="lock-title">
+          Something Magical Awaits You,<br />
+          <span>My Hippu &amp; Ulkapind</span> ✨
+        </h1>
+        <p class="lock-subtitle">
+          Counting every heartbeat until you turn <strong>18</strong> 🌻🌹🌷
+        </p>
+
+        <div id="countdown-grid" class="countdown-grid" role="timer" aria-live="polite">
+          <div class="time-box">
+            <span id="cd-days" class="time-num">00</span>
+            <span class="time-unit">Days</span>
+          </div>
+          <div class="time-sep">:</div>
+          <div class="time-box">
+            <span id="cd-hours" class="time-num">00</span>
+            <span class="time-unit">Hours</span>
+          </div>
+          <div class="time-sep">:</div>
+          <div class="time-box">
+            <span id="cd-mins" class="time-num">00</span>
+            <span class="time-unit">Mins</span>
+          </div>
+          <div class="time-sep">:</div>
+          <div class="time-box">
+            <span id="cd-secs" class="time-num">00</span>
+            <span class="time-unit">Secs</span>
+          </div>
+        </div>
+
+        <p id="midnight-ready-msg" class="midnight-ready hidden">
+          🎉 It’s Midnight! Your 18th Birthday Surprise is Ready! 🎉
+        </p>
+
+        <div class="lock-actions">
+          <button id="unlock-btn" class="primary-glow-btn" type="button">
+            <span class="btn-sparkle">✨</span>
+            <span id="unlock-btn-text">Open Birthday Surprise</span>
+            <span class="btn-sparkle">💖</span>
+          </button>
+          <p id="preview-note" class="preview-note">
+            (Preview anytime before 12:00 AM, or wait for midnight magic ✨)
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MAIN EXPERIENCE (UNLOCKED AFTER MIDNIGHT / CLICK)
+         ========================================================= -->
+    <main id="main-experience" class="main-experience is-locked" aria-hidden="true">
+      <!-- Floating Progress Dots Navigation -->
+      <nav class="section-dots" aria-label="Story sections">
+        <a href="#hero" class="dot active" data-section="hero" aria-label="Happy 18th Birthday"></a>
+        <a href="#garden" class="dot" data-section="garden" aria-label="Flower Garden"></a>
+        <a href="#confession" class="dot" data-section="confession" aria-label="Love Confession"></a>
+        <a href="#wish" class="dot" data-section="wish" aria-label="Make a Wish"></a>
+      </nav>
+
+      <!-- SECTION 2: HAPPY 18TH BIRTHDAY HERO -->
+      <section id="hero" class="story-section hero-section" data-scene-stage="hero">
+        <div class="hero-content">
+          <div class="date-pill">✨ 29 • 11 • 2026 — Turning 18 ✨</div>
+
+          <h1 class="hero-title">
+            Happy 18th Birthday,<br />
+            <span class="gradient-text">My Love!</span>
+            <span class="hero-emojis">🎂✨🌻🌹🌷</span>
+          </h1>
+
+          <p class="hero-sub">
+            A little 3D garden of your favorite blooms, golden-hour skies, and every word my heart has been holding for you.
+          </p>
+
+          <!-- Cute Nickname Badges -->
+          <div class="nickname-row">
+            <button
+              type="button"
+              class="nickname-badge badge-hippu"
+              data-burst="hippu"
+              aria-label="Hippu cute nickname badge"
+            >
+              <span class="badge-glow"></span>
+              <span class="badge-text">HIPPU 🦛💖</span>
+            </button>
+
+            <button
+              type="button"
+              class="nickname-badge badge-ulkapind"
+              data-burst="ulkapind"
+              aria-label="Ulkapind cute nickname badge"
+            >
+              <span class="badge-glow"></span>
+              <span class="badge-text">ULKAPIND ☄️✨</span>
+            </button>
+          </div>
+
+          <a href="#garden" class="scroll-cue" aria-label="Scroll to Flower Garden">
+            <span>Walk through your garden</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 5v14M5 12l7 7 7-7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- SECTION 3: INTERACTIVE FLOWER GARDEN (WHY I LOVE YOU) -->
+      <section id="garden" class="story-section garden-section" data-scene-stage="garden">
+        <div class="section-header">
+          <span class="section-kicker">Interactive Flower Garden</span>
+          <h2 class="section-title">Why I Love You, Bloom by Bloom</h2>
+          <p class="section-desc">
+            Tap any card or any 3D flower around you to watch it bloom with hearts &amp; petals ✨
+          </p>
+        </div>
+
+        <div class="flower-cards-grid">
+          <article
+            class="flower-card glass-panel"
+            data-flower-type="sunflower"
+            tabindex="0"
+            role="button"
+            aria-label="Sunflower: why I love you"
+          >
+            <div class="flower-icon-ring sunflower-ring">🌻</div>
+            <h3>Sunflower</h3>
+            <p>
+              “Because you bring warmth, brightness, and sunshine into every single day of my life.”
+            </p>
+            <span class="card-tap-label">Tap to bloom 🌻✨</span>
+          </article>
+
+          <article
+            class="flower-card glass-panel"
+            data-flower-type="rose"
+            tabindex="0"
+            role="button"
+            aria-label="Rose: why I love you"
+          >
+            <div class="flower-icon-ring rose-ring">🌹</div>
+            <h3>Rose</h3>
+            <p>
+              “Because my love for you grows deeper, softer, and more timeless with every passing moment.”
+            </p>
+            <span class="card-tap-label">Tap to bloom 🌹💖</span>
+          </article>
+
+          <article
+            class="flower-card glass-panel"
+            data-flower-type="tulip"
+            tabindex="0"
+            role="button"
+            aria-label="Tulip: why I love you"
+          >
+            <div class="flower-icon-ring tulip-ring">🌷</div>
+            <h3>Tulip</h3>
+            <p>
+              “Because your smile is pure magic, fresh, and effortlessly beautiful—just like you.”
+            </p>
+            <span class="card-tap-label">Tap to bloom 🌷✨</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 4: INTERACTIVE LOVE QUESTIONS -> LOVE CONFESSION LETTER -->
+      <section id="confession" class="story-section confession-section" data-scene-stage="confession">
+        <!-- Interactive 3-Question Gate -->
+        <div id="love-quiz-card" class="quiz-card glass-panel">
+          <div class="quiz-progress" id="quiz-progress">Question 1 of 3 • Answer from your heart 💖</div>
+          <div class="quiz-emoji" id="quiz-emoji" aria-hidden="true">🥺💖</div>
+          <h2 class="quiz-question" id="quiz-question">Do you love me?</h2>
+          <p class="quiz-tease" id="quiz-tease">Choose carefully, my Hippu 🙈✨</p>
+
+          <div id="quiz-arena" class="quiz-arena">
+            <button id="quiz-yes-btn" class="primary-glow-btn quiz-yes-btn" type="button">
+              Yes 💖
+            </button>
+            <button id="quiz-no-btn" class="ghost-btn quiz-no-btn" type="button">
+              No 🙈
+            </button>
+          </div>
+        </div>
+
+        <!-- Smooth "Here's the confession" Interstitial Pop-Up -->
+        <div id="confession-intro-pop" class="confession-intro-pop glass-panel hidden" aria-live="polite">
+          <div class="intro-pop-emoji" aria-hidden="true">💌✨🌻🌹🌷</div>
+          <h2 class="intro-pop-title">Here’s my confession for you...</h2>
+          <p class="intro-pop-sub">Unlocking my heart’s letter for you, betuuuuuuuu 💖</p>
+        </div>
+
+        <!-- Hidden until all 3 questions are answered -->
+        <div id="letter-wrapper" class="letter-wrapper glass-panel hidden">
+          <div class="letter-ornament top-ornament" aria-hidden="true">🌻 • 🌹 • 🌷</div>
+          <span class="section-kicker">From My Heart To Yours</span>
+          <h2 class="letter-heading">A Letter For Your 18th</h2>
+
+          <div class="letter-body" id="letter-body">
+            <p class="letter-line">
+              Happy 18th Birthday to the most special girl in my universe! 🎂✨ Today isn't just about you turning 18—it's about celebrating the kindness, chaos, warmth, and magic you bring into my life every single day. 🌻🌹🌷
+            </p>
+            <p class="letter-line">
+              Just like sunflowers chase the light, my heart always finds its way back to you. You are as breathtaking as a blooming rose and as pure and comforting as a field of tulips. Watching you grow, smile, and shine is my favorite thing in this world. 💖🥹
+            </p>
+            <p class="letter-line">
+              Whenever life gets loud or heavy, just remember I am always right beside you, cheering the loudest for you, holding your hand, and loving you endlessly. Thank you for being my safe place, my best friend, and my favorite person. 💫❤️
+            </p>
+            <p class="letter-line letter-highlight">
+              Happy Birthday, my <strong>HIPPU</strong> and my <strong>ULKAPIND</strong>! 🦛☄️😂
+            </p>
+            <p class="letter-line letter-hinglish">
+              <em>Janta hu tumhe nhi psnd ese name, but ky kru yrr meri love language h ye... mujhe acha lagta h tumhe tease krna, pareshan krna—but I love u the most betuuuuuuuu!</em> 🥺❤️✨
+            </p>
+          </div>
+
+          <div class="letter-ornament bottom-ornament" aria-hidden="true">Forever Yours 💖</div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: INTERACTIVE "MAKE A WISH" FINALE -->
+      <section id="wish" class="story-section wish-section" data-scene-stage="wish">
+        <div class="wish-overlay">
+          <span class="section-kicker">Your 18th Birthday Wish</span>
+          <h2 class="section-title">Close Your Eyes &amp; Make a Wish</h2>
+          <p class="section-desc">
+            Look at your 3D birthday cake glowing with 18 candles surrounded by sunflowers, roses &amp; tulips.
+          </p>
+
+          <!-- Spacer so the 3D cake sits cleanly in the center of the viewport -->
+          <div class="cake-stage-spacer" aria-hidden="true"></div>
+
+          <div class="wish-controls">
+            <button id="blow-candles-btn" class="primary-glow-btn wish-btn" type="button">
+              <span class="btn-sparkle">🕯️</span>
+              <span id="blow-btn-text">Blow the Candles &amp; Make a Wish ✨</span>
+            </button>
+            <button id="relight-btn" class="ghost-btn hidden" type="button">
+              Relight Candles for Another Wish 🕯️✨
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        Made with endless love for your 18th Birthday • November 29, 2026 💖🌻🌹🌷
+      </footer>
+    </main>
+
+    <!-- Forever & Always Yours Final Glowing Popup -->
+    <div
+      id="forever-modal"
+      class="forever-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="forever-title"
+      aria-hidden="true"
+    >
+      <div class="forever-card glass-panel">
+        <div class="forever-flowers" aria-hidden="true">🌻🌹🌷✨💖</div>
+        <h2 id="forever-title" class="forever-title">Forever &amp; Always Yours ❤️</h2>
+        <p class="forever-sub">
+          May every wish you just whispered come true, my sweet <strong>Hippu</strong> &amp; <strong>Ulkapind</strong>. Happy 18th Birthday, betuuuuuuuu! 🎂✨
+        </p>
+        <button id="close-forever-btn" class="primary-glow-btn small-btn" type="button">
+          Keep Exploring Our Garden 🌸
+        </button>
+      </div>
+    </div>
+
+  </body>
+</html>
